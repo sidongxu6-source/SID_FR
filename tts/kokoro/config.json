@@ -1,0 +1,7 @@
+{
+  "engine": "kokoro-native",
+  "model": "kokoro-v1.0.int8.onnx",
+  "voice": "ff_siwis",
+  "language": "fr-FR",
+  "offline": true
+}
